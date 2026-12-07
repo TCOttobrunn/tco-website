@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% block main %}
 <section class="pagehead"><div class="wrap"><h1>Über uns</h1><p>{{ v.claim }}: {{ v.mitglieder.gesamt }} Mitglieder, davon {{ v.mitglieder.jugend }} Kinder und Jugendliche.</p></div></section>
-<section class="band"><div class="wrap"><img class="gruppe" src="img/gruppenfoto.jpg" alt="Die Tennisfamily des TC Ottobrunn" width="1400" height="884"><div class="strip"><img src="img/halle.jpg" alt="Tennishalle im Winter"><img src="img/fest.jpg" alt="Vereinsfest am Tennispark"><img src="img/halle2.jpg" alt="Kinder-Schnuppertag in der Halle"><img src="img/fest2.jpg" alt="Anmeldestand beim Vereinsfest"></div></div></section>
+<section class="band"><div class="wrap"><img class="gruppe" src="img/gruppenfoto.jpg" alt="Die Tennisfamily des TC Ottobrunn" width="1400" height="884"></div></section>
 <section class="band"><div class="wrap cols">
  <div><h2>Wer wir sind</h2><p>Wir sind ein gemeinnütziger, familienfreundlicher Tennisverein im Herzen von Ottobrunn – <b>von Familien, für Familien, mit Familien</b>.</p><p>{{ v.ueber_uns }}</p></div>
  <div><h2>{{ v.anlage.name }}</h2><p>{{ v.anlage.text }}</p><p class="note">Gastgeber im Tennispark: {{ v.anlage.gastgeber }}</p></div>
