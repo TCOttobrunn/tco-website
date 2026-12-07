@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+{% import "_termine.html" as tm %}
+{% block main %}
+<section class="pagehead"><div class="wrap"><h1>Veranstaltungen</h1><p>Vergangene Veranstaltungen verschwinden automatisch. Anmeldungen laufen über die Vereinslogistik.</p></div></section>
+<section class="band"><div class="wrap cols"><div>{{ tm.liste(termine) }}</div>
+<div class="card"><h3>Anmelden in der Vereinslogistik</h3><p>Für Training, Camps, Spieltreffs und Feste meldest du dich mit deinem Mitglieder-Login in der Vereinslogistik an.</p><p><a class="btn" href="vereinslogistik.html">Zur Vereinslogistik</a></p></div></div></section>
+{% endblock %}

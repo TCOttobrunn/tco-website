@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if seite == 'index.html' %}TC Ottobrunn – The Tennis Family{% else %}{{ titel }} – TC Ottobrunn{% endif %}</title>
+<meta name="description" content="{{ v.kurztext }}">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+{# Menü wie auf der bisherigen Seite, aber nur Punkte mit aktuellen, automatisch gepflegten Inhalten #}
+{% set menu = [
+  ('Home', 'index.html', []),
+  ('Über uns', None, [('Verein und Anlage','verein.html'),('Vorstand','verein.html#vorstand'),('Satzung','verein.html#satzung'),('Partner','verein.html#partner')]),
+  ('Mannschaften', None, [('Unsere Teams','mannschaften.html'),('Spiele und Tabellen (BTV)',v.links.btv_mannschaften)]),
+  ('Tennisschule TH4', v.links.tennishoch4, []),
+  ('Vereinslogistik', 'vereinslogistik.html', []),
+  ('Kontakt', None, [('Ansprechpartner','kontakt.html'),('Mitglied werden','mitglied-werden.html'),('Veranstaltungen','termine.html')]),
+] %}
+<header class="top">
+ <button class="grid-btn" type="button" id="open" aria-label="Menü öffnen" aria-controls="drawer" aria-expanded="false">
+  <svg viewBox="0 0 30 30" aria-hidden="true" fill="currentColor">{% for y in [0,11,22] %}{% for x in [0,11,22] %}<rect x="{{x}}" y="{{y}}" width="8" height="8"/>{% endfor %}{% endfor %}</svg>
+ </button>
+ <a class="logo" href="index.html"><img src="img/logo-vorlage.png" alt="TC Ottobrunn – The Tennis Family" width="150" height="162"></a>
+ <nav class="quick" aria-label="Schnellzugriff"><a href="mannschaften.html">Mannschaften</a><a class="cta" href="mitglied-werden.html">Mitglied werden</a></nav>
+</header>
+<div class="shade" id="shade"></div>
+<nav class="drawer" id="drawer" aria-label="Hauptmenü">
+ <button class="close" type="button" id="close" aria-label="Menü schließen">×</button>
+ {% for label, href, subs in menu %}
+  {% if subs %}
+  <details{% if seite in subs|map(attribute=1)|map('replace','#vorstand','')|map('replace','#satzung','')|map('replace','#partner','')|map('replace','#spiele','')|list %} open{% endif %}>
+   <summary>{{ label }}</summary>
+   {% for sl, sh in subs %}<a href="{{ sh }}"{% if sh == seite %} aria-current="page"{% endif %}>{{ sl }}</a>{% endfor %}
+  </details>
+  {% else %}
+  <a href="{{ href }}"{% if href == seite %} aria-current="page"{% endif %}>{{ label }}</a>
+  {% endif %}
+ {% endfor %}
+</nav>
+<main>
+
+{% block main %}{% endblock %}
+</main>
+<footer>
+ <div class="wrap">
+  <div>
+   <h3>{{ v.name }}</h3>
+   <p>{{ v.adresse.strasse }}<br>{{ v.adresse.ort }}</p>
+   <p><a href="mailto:{{ v.email }}">{{ v.email }}</a></p>
+  </div>
+  <div>
+   <h3>Links</h3>
+   <p><a href="vereinslogistik.html">Vereinslogistik (Mitglieder-Login)</a></p>
+   <p><a href="{{ v.links.btv_verein }}">Unser Verein beim BTV</a></p>
+   <p><a href="{{ v.links.tennishoch4 }}">Tennisschule Tennishoch4</a></p>
+  </div>
+  <div>
+   <h3>Rechtliches</h3>
+   <p><a href="impressum.html">Impressum</a></p>
+   <p><a href="datenschutz.html">Datenschutz</a></p>
+   <p><a href="docs/satzung.pdf">Satzung (PDF)</a></p>
+  </div>
+ </div>
+ <p class="wrap stamp">Automatisch aktualisiert am {{ heute | lang }}</p>
+</footer>
+<script>{const d=document.getElementById('drawer'),s=document.getElementById('shade'),o=document.getElementById('open'),c=document.getElementById('close');const set=v=>{d.classList.toggle('open',v);s.classList.toggle('open',v);o.setAttribute('aria-expanded',v);if(v)c.focus();else o.focus()};o.addEventListener('click',()=>set(true));c.addEventListener('click',()=>set(false));s.addEventListener('click',()=>set(false));document.addEventListener('keydown',e=>{if(e.key==='Escape'&&d.classList.contains('open'))set(false)})}</script>
+</body>
+</html>

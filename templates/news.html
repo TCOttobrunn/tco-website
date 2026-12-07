@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="pagehead"><div class="wrap"><h1>News</h1><p>Aktuelles und Archiv</p></div></section>
+<section class="band"><div class="wrap cols news">
+ <div><h2>Aktuell</h2>{% for n in news %}<article><time datetime="{{ n.datum }}">{{ n.datum | lang }}</time><h3>{{ n.titel }}</h3>{{ n.html | safe }}</article>{% else %}<p class="empty">Gerade gibt es keine Neuigkeiten.</p>{% endfor %}</div>
+ <div><h2>Archiv</h2>{% for n in archiv %}<article><time datetime="{{ n.datum }}">{{ n.datum | lang }}</time><h3>{{ n.titel }}</h3>{{ n.html | safe }}</article>{% else %}<p class="empty">Noch nichts im Archiv.</p>{% endfor %}</div>
+</div></section>
+{% endblock %}

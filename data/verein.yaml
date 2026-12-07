@@ -1,0 +1,138 @@
+# Stammdaten des TC Ottobrunn e.V. – EINE Quelle für die ganze Website.
+# Änderung hier wirkt auf allen Seiten (Impressum, Kontakt, Vorstand, Beiträge).
+# "stand" = wann zuletzt geprüft. Der wöchentliche Wächter meldet, wenn älter als 12 Monate.
+
+stand: 2026-12-07
+
+name: TC Ottobrunn e.V.
+claim: The Tennis Family
+kurztext: >-
+  Wir sind ein junger Tennisverein im Herzen von Ottobrunn.
+  Familien stehen bei uns im Mittelpunkt – vom ersten Ballkontakt
+  bis zur Mannschaft in der Bayernliga.
+adresse:
+  strasse: Schwalbenstraße 104
+  ort: 85521 Ottobrunn
+email: info@tc-ottobrunn.de
+register: Amtsgericht München, VR 207864
+btv_vereinsnummer: "01142"
+
+# Mitgliederzahl laut MV 2026
+mitglieder:
+  gesamt: 276
+  erwachsene: 102
+  jugend: 174
+  stand: MV 15.03.2026
+
+# Mannschaften: Zahl und Saison einmal pro Saison anpassen (Wächter erinnert über "stand").
+mannschaften:
+  anzahl: 21
+  saison: Winterrunde 2026/27
+  text: 10 Jugend- und 11 Erwachsenenmannschaften
+
+anlage:
+  name: Unsere Plätze
+  text: >-
+    Im Sommer spielen wir im Tennispark Ottobrunn an der Schwalbenstraße 104,
+    im Winter auf den Hallenplätzen der Tennisanlage Sperk in der Otto-Hahn-Straße 46 in Riemerling.
+    Beide Anlagen sind öffentlich und werden auch von anderen Vereinen und Tennisschulen genutzt.
+    Die Platzgebühr zahlt ihr bei der Nutzung direkt vor Ort; ausgenommen sind Vereinsevents,
+    Clubmeisterschaften und andere Angebote, die der Verein organisiert.
+  gastgeber: Stefan und Christine Samweber (Anlagenbetreuung und Gastronomie im Tennispark)
+
+ueber_uns: >-
+  Die Tennis Family hat Platz für Anfänger, Wiedereinsteiger, genauso wie für ambitionierte
+  Mannschafts- und Turnierspieler und natürlich für alle Generationen. Wir freuen uns, wenn du
+  mitmachst: als Spieler, als anfeuernder Zuschauer oder als Unterstützung in der Organisation.
+  Mit vielen helfenden Händen, Ideen, Engagement, sportlichem Können, Ehrgeiz und Fairness
+  wird aus der Freude am Sport eine familiäre Gemeinschaft.
+
+vorstand:
+  - rolle: 1. Vorsitzender
+    name: Dr. Dierk Schindler
+    aufgabe: Außenvertretung, Gemeinde, offizielle Kommunikation
+  - rolle: Sportwart und 2. Vorsitzender
+    name: Jens Seeliger
+    aufgabe: Erwachsenen-Mannschaften, BTV
+  - rolle: Schatzmeister
+    name: Giso Kleinmann
+    aufgabe: Finanzen, Beiträge, Lastschriften
+  - rolle: Jugendwartin
+    name: Katharina Steinfeld
+    aufgabe: Jugend, Förderkonzept, Athletik
+  - rolle: Schriftführerin und Mitgliederverwaltung
+    name: Bettina Scheele
+    aufgabe: Protokolle, Mitgliederverwaltung
+  - rolle: Beisitzerin
+    name: Katrin Bohlmann
+  - rolle: Beisitzer
+    name: Reiner Rakobrandt
+
+# Ansprechpartner statt Kontaktformular (Wunsch Jens, 08/2025).
+# E-Mail-Adressen erst eintragen, wenn die Person zugestimmt hat. Leer = info@.
+ansprechpartner:
+  - thema: Mannschaftsspiel Erwachsene
+    name: Jens Seeliger
+    email: ""
+  - thema: Jugend und Mannschaftsspiel Kinder
+    name: Katharina Steinfeld
+    email: ""
+  - thema: Mitgliedschaft und Beiträge
+    name: Bettina Scheele
+    email: ""
+  - thema: Finanzen und Lastschriften
+    name: Giso Kleinmann
+    email: ""
+
+# Beitragsordnung (Stand 01.01.2023) – Quelle: Mitgliedsantrag mit Gebührenordnung
+beitraege:
+  stand: 01.01.2023
+  einzeln:
+    - [Erwachsene/r, 120]
+    - [Kind bis 7 Jahre, 50]
+    - [Kind ab 7 Jahre, 70]
+  familie_text: >-
+    Familien-Bonus: 10 % Rabatt auf den Erwachsenen-Beitrag bei einem Kind,
+    20 % ab zwei Kindern; zwei Erwachsene ohne Kind zahlen 228 € (10 % auf den zweiten Beitrag).
+    Als Kind gelten auch junge Erwachsene bis 25 Jahre mit Ausbildungsnachweis.
+  hinweise:
+    - Der Beitrag umfasst die Mitgliedschaft. Platzgebühren für freies Spiel werden separat beim Pächter bezahlt.
+    - Eintritt bis 30.06. voller Jahresbeitrag, bis 30.09. die Hälfte, ab 01.10. beitragsfrei bis Jahresende.
+    - Kündigung schriftlich bis 31.10. zum Jahresende.
+
+# Was die Mitgliedschaft enthält (Text Jens, 07/2025)
+leistungen_enthalten:
+  - Verbandsgebühren an den Bayerischen Tennis-Verband (BTV)
+  - Meldegebühren für Kinder-, Jugend- und Erwachsenenmannschaften, Sommer und Winter
+  - Platzkosten für die Mannschaftsspiele im Sommer
+  - Bälle für Sommer- und Winterrunde
+  - Verpflegungsgutscheine bei Heimspielen der Sommerrunde (ohne Getränke)
+leistungen_extra:
+  - Hallengebühren der Winterrunde (Abrechnung nach Einsätzen)
+  - Platzgebühren für freies Spiel oder Training (SommerCard beim Pächter)
+  - Training und Camps über unseren Partner Tennishoch4
+  - Unkostenbeiträge für Feste und Veranstaltungen
+  - LK-Lizenz und Turniergebühren
+
+links:
+  vereinslogistik: https://vereinslogistik.com/cgi-bin/kal.cgi?vid=100
+  # Startseite des TCO in der Vereinslogistik (vid=100), wird auf der Unterseite eingebettet
+  vereinslogistik_mobil: https://vereinslogistik.com/cgi-bin/vereinslogistik_mobil.cgi?vid=100
+  btv_verein: https://www.btv.de/de/mein-verein/vereinsseite/tc-ottobrunn.html
+  btv_mannschaften: https://www.btv.de/de/mein-verein/vereinsseite/tc-ottobrunn.html#Mannschaften
+  tennishoch4: https://www.tennishoch4.com
+  tennis_de: https://www.tennis.de
+
+partner:
+  - name: Tennishoch4
+    text: >-
+      Unsere Tennisschule und starker Partner bei Events, Mannschaftstraining und der sportlichen
+      Entwicklung des Vereins. Headcoach und Geschäftsführerin ist Christina Schindler.
+      Training, Förderkonzept und Camps bucht ihr direkt bei Tennishoch4.
+    link: https://www.tennishoch4.com
+  - name: Tennisanlage Sperk
+    text: Unsere Winterheimat mit Hallenplätzen in Riemerling.
+    link: http://www.tennis-sperk.de
+  - name: Schinderhannes Riemerling
+    text: Gastronomie und Treffpunkt in Riemerling.
+    link: https://schinderhannes-riemerling.de

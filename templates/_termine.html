@@ -1,0 +1,20 @@
+{% macro liste(termine, n=99) %}
+{% if termine %}
+<ul class="dates">
+{% for t in termine[:n] %}
+ <li>
+  <span class="cal"><b>{{ '%02d' % t.von.day }}</b><span>{{ ['Jan','Feb','Mär','Apr','Mai','Jun','Jul','Aug','Sep','Okt','Nov','Dez'][t.von.month-1] }}</span></span>
+  <div>
+   <h3>{{ t.titel }}</h3>
+   <p>{% if t.bis != t.von %}{{ t.von | kurz }} bis {{ t.bis | jahr }}{% else %}{{ t.von | jahr }}{% endif %}{% if t.ort %} · {{ t.ort }}{% endif %}</p>
+   {% if t.text %}<p>{{ t.text }}</p>{% endif %}
+   {% if t.link %}<p><a href="{{ t.link }}">Zur Anmeldung in der Vereinslogistik</a></p>{% endif %}
+  </div>
+ </li>
+{% endfor %}
+</ul>
+{% else %}
+<p class="empty">Gerade stehen keine besonderen Termine an. Neue Termine erscheinen hier automatisch, sobald sie im Vereinskalender stehen.</p>
+{% endif %}
+<p class="note" style="margin-top:12px">Alle aktuellen Termine wie Training, Spieltreffs und Mannschaftstermine stehen im <a href="vereinslogistik.html">Terminkalender der Vereinslogistik</a>.</p>
+{% endmacro %}

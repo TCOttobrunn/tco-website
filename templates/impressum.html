@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="pagehead"><div class="wrap"><h1>Impressum</h1></div></section>
+<section class="band"><div class="wrap">
+ <h2>Angaben gemäß § 5 DDG</h2>
+ <p>{{ v.name }}<br>{{ v.adresse.strasse }}<br>{{ v.adresse.ort }}</p>
+ <p>Eingetragen im Vereinsregister: {{ v.register }}</p>
+ <h3>Vertreten durch den Vorstand nach § 26 BGB</h3>
+ <p>{% for p in v.vorstand[:3] %}{{ p.name }} ({{ p.rolle }}){% if not loop.last %}<br>{% endif %}{% endfor %}<br>Vertretung durch zwei Vorstandsmitglieder gemeinsam.</p>
+ <h3>Kontakt</h3>
+ <p>E-Mail: <a href="mailto:{{ v.email }}">{{ v.email }}</a></p>
+ <h3>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h3>
+ <p>{{ v.vorstand[0].name }}, Anschrift wie oben</p>
+ <h3>Haftung für Links</h3>
+ <p>Unsere Seite verlinkt auf Angebote Dritter, etwa den Bayerischen Tennis-Verband, die Vereinslogistik und Tennishoch4. Für deren Inhalte sind die jeweiligen Anbieter verantwortlich.</p>
+</div></section>
+{% endblock %}

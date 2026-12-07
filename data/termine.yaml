@@ -1,0 +1,18 @@
+# Termine. Vergangene Termine verschwinden automatisch von der Website.
+# Automatisch: Ist unten "ical_url" gesetzt (Kalender-Export der Vereinslogistik o. Ä.),
+# werden die Termine daraus täglich übernommen und mit diesen hier zusammengeführt.
+ical_url: ""
+
+termine:
+  - titel: Vorbereitungscamp Erwachsene
+    von: 2027-04-16
+    bis: 2027-04-18
+    ort: Tennispark Schwalbenstraße
+    text: Saisonvorbereitung für alle Mannschaftsspielerinnen und -spieler.
+    anmeldung: vereinslogistik
+  - titel: Vorbereitungscamp Jugend
+    von: 2027-04-23
+    bis: 2027-04-24
+    ort: Tennispark Schwalbenstraße
+    text: Saisonvorbereitung für unsere Jugendmannschaften.
+    anmeldung: vereinslogistik

@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="pagehead"><div class="wrap"><h1>Mitglied werden</h1><p>Antrag ausfüllen, unterschreiben, an uns schicken. Den Beitrag ziehen wir per Lastschrift ein.</p></div></section>
+<section class="band"><div class="wrap cols">
+ <div>
+  <h2>Jahresbeiträge</h2>
+  <table>
+   <thead><tr><th>Mitglied</th><th class="num">Beitrag</th></tr></thead>
+   <tbody>{% for name, b in v.beitraege.einzeln %}<tr><td>{{ name }}</td><td class="num">{{ b }} €</td></tr>{% endfor %}</tbody>
+  </table>
+  <p style="margin-top:16px">{{ v.beitraege.familie_text }}</p>
+  <p class="note">Beitragsordnung Stand {{ v.beitraege.stand }}</p>
+ </div>
+ <div class="card">
+  <h3>So wirst du Mitglied</h3>
+  <ol>
+   <li>Mitgliedsantrag herunterladen und ausfüllen</li>
+   <li>SEPA-Mandat unterschreiben</li>
+   <li>An {{ v.email }} oder per Post an {{ v.adresse.strasse }}, {{ v.adresse.ort }} schicken</li>
+  </ol>
+  <p><a class="btn" href="docs/mitgliedsantrag.pdf">Mitgliedsantrag (PDF)</a></p>
+  <ul class="check note">{% for h in v.beitraege.hinweise %}<li>{{ h }}</li>{% endfor %}</ul>
+ </div>
+</div></section>
+<section class="band soft"><div class="wrap cols">
+ <div><h2>Im Beitrag enthalten</h2><ul class="check">{% for l in v.leistungen_enthalten %}<li>{{ l }}</li>{% endfor %}</ul></div>
+ <div><h2>Extra und separat</h2><ul class="check">{% for l in v.leistungen_extra %}<li>{{ l }}</li>{% endfor %}</ul></div>
+</div></section>
+{% endblock %}

@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="pagehead"><div class="wrap"><h1>Kontakt</h1><p>Schreib direkt an die richtige Person.</p></div></section>
+<section class="band"><div class="wrap cols">
+ <div>
+  <ul class="people">{% for a in v.ansprechpartner %}<li><b>{{ a.name }}</b><span>{{ a.thema }}</span><p class="note"><a href="mailto:{{ a.email or v.email }}">{{ a.email or v.email }}</a></p></li>{% endfor %}</ul>
+ </div>
+ <div class="card">
+  <h3>{{ v.name }}</h3>
+  <p>{{ v.adresse.strasse }}<br>{{ v.adresse.ort }}</p>
+  <p><a href="mailto:{{ v.email }}">{{ v.email }}</a></p>
+  <p class="note">Für Platzbuchung und Gastronomie ist der Pächter der Anlage zuständig.</p>
+ </div>
+</div></section>
+{% endblock %}

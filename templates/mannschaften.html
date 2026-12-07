@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="pagehead"><div class="wrap"><h1>Mannschaften</h1><p>{{ v.mannschaften.anzahl }} Teams in der {{ v.mannschaften.saison }}: {{ v.mannschaften.text }}</p></div></section>
+<section class="band"><div class="wrap cols">
+ <div>
+  <h2>Teams, Spiele, Tabellen</h2>
+  <p>Welche Mannschaften gemeldet sind, wann sie spielen und wie sie stehen, veröffentlicht der Bayerische Tennis-Verband auf unserer Vereinsseite. Dort ist alles immer aktuell, auch nach jedem Spieltag.</p>
+  <div class="btns" style="justify-content:flex-start"><a class="btn" href="{{ v.links.btv_mannschaften }}">Zu unseren Mannschaften beim BTV</a></div>
+ </div>
+ <div class="card">
+  <h3>Mitspielen</h3>
+  <p>Wir freuen uns immer über neue Mannschaftsspielerinnen und -spieler, in der Jugend wie bei den Erwachsenen. Für Punktspiele brauchst du eine Mitgliedschaft im TCO.</p>
+  <ul class="check">{% for a in v.ansprechpartner[:2] %}<li><b>{{ a.thema }}:</b> {{ a.name }}</li>{% endfor %}</ul>
+  <p><a href="kontakt.html">Zum Kontakt</a> · <a href="mitglied-werden.html">Mitglied werden</a></p>
+ </div>
+</div></section>
+<section class="band soft"><div class="wrap cols">
+ <div><h2>Heimspiele</h2><p>{{ v.anlage.text }}</p></div>
+ <div><h2>Kosten</h2><p>Meldegebühren, Bälle und im Sommer die Platzkosten der Punktspiele trägt der Verein. Die Hallenkosten der Winterrunde werden nach Einsätzen abgerechnet.</p></div>
+</div></section>
+{% endblock %}

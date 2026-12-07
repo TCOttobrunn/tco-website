@@ -1,0 +1,40 @@
+# Täglich um 6 Uhr: Seite neu bauen (Abgelaufenes fällt raus) und veröffentlichen.
+# Montags zusätzlich: Wächter prüft auf veraltete Inhalte und öffnet ein Issue.
+name: Website
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "0 5 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+  issues: write
+jobs:
+  bauen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - name: Seite bauen
+        run: python scripts/build.py
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: public }
+      - name: Wächter (montags)
+        if: github.event_name == 'schedule' && github.event.schedule == '0 5 * * *'
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          if [ "$(date +%u)" = "1" ]; then
+            python scripts/check_stale.py > bericht.txt || gh issue create --title "Website: bitte prüfen" --body-file bericht.txt
+          fi
+  veroeffentlichen:
+    needs: bauen
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: "${{ steps.d.outputs.page_url }}" }
+    steps:
+      - id: d
+        uses: actions/deploy-pages@v4

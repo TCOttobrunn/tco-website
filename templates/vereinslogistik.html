@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="pagehead"><div class="wrap"><h1>Vereinslogistik</h1><p>Alle Vereinstermine und Angebote, auch von Tennishoch4, mit Anmeldung in zwei Klicks. Für die Anmeldung brauchst du deinen Mitglieder-Login.</p></div></section>
+<section class="vl">
+ <iframe src="{{ v.links.vereinslogistik }}" title="TCO in der Vereinslogistik" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+ <p class="vl-fallback">Wird oben nichts angezeigt? <a href="{{ v.links.vereinslogistik }}" target="_blank" rel="noopener">Vereinslogistik im neuen Fenster öffnen</a> · <a href="{{ v.links.vereinslogistik_mobil }}" target="_blank" rel="noopener">Mobile Ansicht</a></p>
+</section>
+<section class="band soft"><div class="wrap cols">
+ <div><h2>Erste Anmeldung</h2><p>Dein Benutzername ist der Vorname und das Geburtsdatum des ältesten angemeldeten Familienmitglieds, zum Beispiel Sandra03071977. Ein Passwort legst du über „Passwort vergessen“ selbst fest.</p></div>
+ <div><h2>Was du dort findest</h2><ul class="check"><li>Training, Camps, Spieltreffs und Feste mit Anmeldung</li><li>Deine Mitgliedsdaten, selbst änderbar</li><li>Newsletter und TCO-Liveticker an- und abmelden</li></ul></div>
+</div></section>
+{% endblock %}

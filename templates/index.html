@@ -1,0 +1,67 @@
+{% extends "base.html" %}
+{% import "_termine.html" as tm %}
+{% block main %}
+<section class="welcome">
+ <h1>Herzlich willkommen beim TC-Ottobrunn e.V. – The Tennis Family</h1>
+ <div class="strip" aria-hidden="true">
+  <img src="img/foto1.jpg" alt=""><img src="img/foto2.jpg" alt=""><img src="img/foto3.jpg" alt=""><img src="img/foto4.jpg" alt="">
+ </div>
+ <div class="intro">
+  <p>Wir sind ein gemeinnütziger, familienfreundlicher Tennisverein im Herzen von Ottobrunn – <b>von Familien, für Familien, mit Familien</b>.</p>
+  <p>Die Tennisfamily hat Platz für Anfänger, Wiedereinsteiger, genauso wie für ambitionierte Mannschafts- und Turnierspieler und natürlich für alle Generationen.</p>
+ </div>
+ <div class="facts">
+  <div><b>{{ v.mitglieder.gesamt }}</b><span>Mitglieder</span></div>
+  <div><b>{{ v.mitglieder.jugend }}</b><span>Kinder und Jugendliche</span></div>
+  <div><b>{{ v.mannschaften.anzahl }}</b><span>Mannschaften {{ v.mannschaften.saison }}</span></div>
+ </div>
+ <div class="btns"><a class="btn" href="mitglied-werden.html">Mitglied werden</a><a class="btn ghost" href="mannschaften.html">Unsere Mannschaften</a></div>
+</section>
+
+<section class="band">
+ <div class="wrap cols">
+  <div>
+   <h2>Spielbetrieb</h2>
+   <p>Unsere Mannschaften spielen im Sommer und Winter in den Ligen des Bayerischen Tennis-Verbands, von der Kreisklasse bis zur Bayernliga. Aktuelle Spielpläne, Ergebnisse und Tabellen pflegt der BTV, deshalb findest du sie immer tagesaktuell auf unserer Vereinsseite dort.</p>
+   <div class="btns" style="justify-content:flex-start"><a class="btn" href="{{ v.links.btv_mannschaften }}">Mannschaften und Tabellen</a><a class="btn ghost" href="{{ v.links.btv_verein }}">BTV-Vereinsseite</a></div>
+  </div>
+  <div class="card">
+   <h3>Heimspiele</h3>
+   <p>Im Sommer im Tennispark Ottobrunn, Schwalbenstraße 104, im Winter in der Tennisanlage Sperk in Riemerling. Zuschauer sind immer willkommen!</p>
+   <p class="note">Mannschaftsspieler treffen sich zu Training und Absprachen über die <a href="vereinslogistik.html">Vereinslogistik</a>.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band soft">
+ <div class="wrap cols">
+  <div>
+   <div class="head"><h2>Veranstaltungen</h2><a href="termine.html">Alle</a></div>
+   {{ tm.liste(termine, 3) }}
+  </div>
+  <div class="news">
+   <div class="head"><h2>Neuigkeiten</h2>{% if archiv %}<a href="news.html">Archiv</a>{% endif %}</div>
+   {% for n in news[:3] %}
+   <article><time datetime="{{ n.datum }}">{{ n.datum | lang }}</time><h3>{{ n.titel }}</h3>{{ n.html | safe }}</article>
+   {% else %}
+   <p class="empty">Gerade gibt es keine Neuigkeiten.</p>
+   {% endfor %}
+  </div>
+ </div>
+</section>
+
+<section class="band blue">
+ <div class="wrap cols">
+  <div>
+   <h2>Mannschaftsspieler gesucht</h2>
+   <p>Von der Südliga bis zur Bayernliga: Wir melden Teams für Kinder, Jugend, Damen und Herren im Sommer und Winter. Sprich einfach unsere Sportwarte an.</p>
+  </div>
+  <div>
+   <ul class="check">
+   {% for a in v.ansprechpartner[:2] %}<li><b>{{ a.thema }}:</b> {{ a.name }}{% if a.email %}, <a href="mailto:{{ a.email }}">{{ a.email }}</a>{% endif %}</li>{% endfor %}
+   </ul>
+   <p><a class="btn" href="kontakt.html">Kontakt aufnehmen</a></p>
+  </div>
+ </div>
+</section>
+{% endblock %}

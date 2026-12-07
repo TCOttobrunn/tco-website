@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="pagehead"><div class="wrap"><h1>Datenschutz</h1></div></section>
+<section class="band"><div class="wrap">
+ <h2>Verantwortlich</h2>
+ <p>{{ v.name }}, {{ v.adresse.strasse }}, {{ v.adresse.ort }}, <a href="mailto:{{ v.email }}">{{ v.email }}</a></p>
+ <h2>Was beim Besuch dieser Website passiert</h2>
+ <p>Diese Website setzt keine Cookies, nutzt keine Analyse- oder Werbedienste und lädt Schriften und Bilder ausschließlich von unserem eigenen Server. Einzige Ausnahme ist die Unterseite Vereinslogistik (siehe unten). Der Hoster verarbeitet beim Aufruf technisch notwendige Daten (IP-Adresse, Zeitpunkt, aufgerufene Seite) in Server-Logs, um die Seite auszuliefern und vor Missbrauch zu schützen (Art. 6 Abs. 1 lit. f DSGVO).</p>
+ <h2>Eingebettete Vereinslogistik</h2>
+ <p>Auf der Unterseite „Vereinslogistik“ binden wir den Terminkalender und Mitglieder-Login unseres Vereinsverwaltungs-Anbieters vereinslogistik.com ein. Beim Aufruf dieser Unterseite stellt dein Browser eine Verbindung zu dessen Servern her; dabei wird deine IP-Adresse übertragen. Für den Login und die dort gespeicherten Mitgliedsdaten gelten die Datenschutzhinweise der Vereinslogistik.</p>
+ <h2>Externe Links</h2>
+ <p>Klickst du auf einen Link zur Vereinslogistik, zum BTV oder zu Tennishoch4, gelten dort deren Datenschutzhinweise.</p>
+ <h2>Deine Rechte</h2>
+ <p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Widerspruch und Datenübertragbarkeit sowie auf Beschwerde beim Bayerischen Landesamt für Datenschutzaufsicht. Schreib uns dazu an {{ v.email }}.</p>
+ <p class="note">Der Name des Hosters wird nach dessen Auswahl ergänzt.</p>
+</div></section>
+{% endblock %}

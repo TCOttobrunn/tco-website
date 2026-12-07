@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="pagehead"><div class="wrap"><h1>Über uns</h1><p>{{ v.claim }}: {{ v.mitglieder.gesamt }} Mitglieder, davon {{ v.mitglieder.jugend }} Kinder und Jugendliche.</p></div></section>
+<section class="band"><div class="wrap cols">
+ <div><h2>Wer wir sind</h2><p>Wir sind ein gemeinnütziger, familienfreundlicher Tennisverein im Herzen von Ottobrunn – <b>von Familien, für Familien, mit Familien</b>.</p><p>{{ v.ueber_uns }}</p></div>
+ <div><h2>{{ v.anlage.name }}</h2><p>{{ v.anlage.text }}</p><p class="note">Gastgeber im Tennispark: {{ v.anlage.gastgeber }}</p></div>
+</div></section>
+<section class="band soft" id="vorstand"><div class="wrap">
+ <h2>Vorstand</h2>
+ <ul class="people">
+ {% for p in v.vorstand %}
+  <li><span class="ini" aria-hidden="true">{{ p.name.replace('Dr. ','').split()[0][0] }}{{ p.name.split()[-1][0] }}</span><b>{{ p.name }}</b><span>{{ p.rolle }}</span>{% if p.aufgabe %}<p class="note">{{ p.aufgabe }}</p>{% endif %}</li>
+ {% endfor %}
+ </ul>
+</div></section>
+<section class="band"><div class="wrap cols">
+ <div id="satzung"><h2>Satzung</h2><p>Grundlage unserer Vereinsarbeit ist die Satzung in der Fassung 2.1 von 2021. Der TC Ottobrunn ist als gemeinnützig anerkannt.</p><p><a class="btn" href="docs/satzung.pdf">Satzung als PDF</a></p></div>
+ <div><h2>Mitmachen</h2><p>Ein Verein lebt vom Mitmachen: beim Sommerfest, bei Vereinsmeisterschaften oder als Mannschaftsführer. Sprich uns an.</p><p><a href="kontakt.html">Zum Kontakt</a></p></div>
+</div></section>
+<section class="band soft" id="partner"><div class="wrap">
+ <h2>Partner</h2>
+ <ul class="people">{% for p in v.partner %}<li><b>{{ p.name }}</b><p class="note">{{ p.text }}</p><p><a href="{{ p.link }}">{{ p.link.split('//')[1] }}</a></p></li>{% endfor %}</ul>
+</div></section>
+{% endblock %}
