@@ -138,3 +138,4 @@ footer p{margin:0 0 6px}
 .vl iframe{display:block;width:100%;max-width:1240px;height:min(82vh,1100px);min-height:560px;margin:0 auto;border:1px solid var(--line);border-radius:8px;background:#fff}
 .vl-fallback{text-align:center;color:var(--mute);font-size:17px;margin:12px 0 0}
 .gruppe{width:100%;max-width:900px;height:auto;margin:0 auto;border-radius:6px}
+.strip1{max-width:980px;margin:0 auto}.strip1 img{width:100%;height:auto}.gruppe{margin-bottom:8px}
