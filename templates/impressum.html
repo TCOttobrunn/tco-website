@@ -4,14 +4,28 @@
 <section class="band"><div class="wrap">
  <h2>Angaben gemäß § 5 DDG</h2>
  <p>{{ v.name }}<br>{{ v.adresse.strasse }}<br>{{ v.adresse.ort }}</p>
- <p>Eingetragen im Vereinsregister: {{ v.register }}</p>
- <h3>Vertreten durch den Vorstand nach § 26 BGB</h3>
- <p>{% for p in v.vorstand[:3] %}{{ p.name }} ({{ p.rolle }}){% if not loop.last %}<br>{% endif %}{% endfor %}<br>Vertretung durch zwei Vorstandsmitglieder gemeinsam.</p>
- <h3>Kontakt</h3>
- <p>E-Mail: <a href="mailto:{{ v.email }}">{{ v.email }}</a></p>
+ <p>E-Mail: <a href="mailto:{{ v.email }}">{{ v.email }}</a><br>Internet: <a href="https://tc-ottobrunn.net">tc-ottobrunn.net</a></p>
+ <p>Vereinsregister: Amtsgericht München, VR 207864</p>
+ <h3>Vorstand</h3>
+ <ul>
+  <li>Dr. Dierk Schindler, 1. Vorstand*</li>
+  <li>Jens Seeliger, 2. Vorstand und Sportwart*</li>
+  <li>Giso Kleinmann, Schatzmeister*</li>
+  <li>Katharina Steinfeld, Jugendwartin</li>
+  <li>Bettina Scheele, Schriftführerin und Mitgliederangelegenheiten</li>
+  <li>Katrin Bohlmann, Beisitzerin</li>
+  <li>Reiner Rakobrandt, Beisitzer</li>
+ </ul>
+ <p>* vertretungsberechtigt</p>
  <h3>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h3>
- <p>{{ v.vorstand[0].name }}, Anschrift wie oben</p>
+ <p>Dr. Dierk Schindler, Jens Seeliger und Giso Kleinmann, Anschrift wie oben</p>
+ <h3>Satzung</h3>
+ <p><a href="docs/satzung.pdf">Satzung des TC Ottobrunn e.V. (PDF)</a></p>
+ <h3>Urheberrechte, Nutzung und Haftung</h3>
+ <p>Die Bilder, Texte und grafischen Gestaltungen auf dieser Website sind urheberrechtlich geschützt. Das Urheberrecht und die Nutzungsrechte für veröffentlichte, selbst erstellte Objekte bleiben allein beim TC Ottobrunn e.V. bzw. bei ihrem Ersteller. Der Inhalt dieser Website und Teile davon, insbesondere Bilder, Grafiken oder Texte, dürfen nur nach vorheriger, ausdrücklicher und schriftlicher Genehmigung des TC Ottobrunn e.V. in anderen elektronischen oder gedruckten Publikationen vervielfältigt oder verwendet werden.</p>
+ <p>Der TC Ottobrunn e.V. ist stets um Richtigkeit, Aktualität und Qualität der bereitgestellten Informationen bemüht. Dennoch können in einem ehrenamtlich geführten, gemeinnützigen Verein Fehler nicht ausgeschlossen werden. Haftungsansprüche gegen den TC Ottobrunn e.V. für Schäden, die durch die Nutzung oder vorübergehende Nichtverfügbarkeit der Informationen oder durch fehlerhafte oder unvollständige Informationen entstehen, sind ausgeschlossen, sofern kein vorsätzliches oder grob fahrlässiges Verschulden vorliegt. Der Verein behält sich vor, Teile der Seiten oder das gesamte Angebot ohne Ankündigung zu verändern, zu ergänzen, zu löschen oder die Veröffentlichung zeitweise oder endgültig einzustellen.</p>
  <h3>Haftung für Links</h3>
- <p>Unsere Seite verlinkt auf Angebote Dritter, etwa den Bayerischen Tennis-Verband, die Vereinslogistik und Tennishoch4. Für deren Inhalte sind die jeweiligen Anbieter verantwortlich.</p>
+ <p>Unsere Seite verlinkt auf Angebote Dritter, etwa den Bayerischen Tennis-Verband, die Vereinslogistik und Tennishoch4. Auf deren Gestaltung und Inhalte hat der TC Ottobrunn e.V. keinen Einfluss. Für die Inhalte sind die jeweiligen Anbieter verantwortlich. Zum Zeitpunkt der Verlinkung waren keine rechtswidrigen Inhalte erkennbar. Wir distanzieren uns von Inhalten verlinkter Seiten, die nach der Linksetzung verändert wurden. Bei Bekanntwerden von Rechtsverletzungen entfernen wir solche Links umgehend.</p>
+ <p>Sollten einzelne Formulierungen dieses Textes der geltenden Rechtslage nicht oder nicht mehr entsprechen, bleiben die übrigen Teile davon unberührt.</p>
 </div></section>
 {% endblock %}
