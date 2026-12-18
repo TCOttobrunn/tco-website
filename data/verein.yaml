@@ -103,12 +103,12 @@ beitraege:
 # Was die Mitgliedschaft enthält (Text Jens, 07/2025)
 leistungen_enthalten:
   - Verbandsgebühren an den Bayerischen Tennis-Verband (BTV)
-  - Meldegebühren für Kinder-, Jugend- und Erwachsenenmannschaften, Sommer und Winter
-  - Platzkosten für die Mannschaftsspiele im Sommer
-  - Bälle für Sommer- und Winterrunde
+  - Meldegebühren für Kinder-, Jugend- und Erwachsenenmannschaften der Sommerrunde
+  - Platzkosten für die Mannschaftsspiele der Sommerrunde
+  - Bälle der Sommerrunde
   - Verpflegungsgutscheine bei Heimspielen der Sommerrunde (ohne Getränke)
 leistungen_extra:
-  - Hallengebühren der Winterrunde (Abrechnung nach Einsätzen)
+  - Die gesamte Winterrunde (Meldegebühren, Hallengebühren und Bälle), Abrechnung nach Einsätzen
   - Platzgebühren für freies Spiel oder Training (SommerCard beim Pächter)
   - Training und Camps über unseren Partner Tennishoch4
   - Unkostenbeiträge für Feste und Veranstaltungen
