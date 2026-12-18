@@ -103,9 +103,12 @@ def main():
         t["bis"] = d(t.get("bis") or t["von"])
         if t.get("anmeldung") == "vereinslogistik":
             t["link"] = "vereinslogistik.html"
-        if t["bis"] >= TODAY:
+        if t["bis"] >= TODAY and (not t.get("platzhalter") or t["von"] <= TODAY):
             termine.append(t)
-    termine.sort(key=lambda t: t["von"])
+    echte = sorted((t for t in termine if not t.get("platzhalter")), key=lambda t: t["von"])
+    platz = sorted((t for t in termine if t.get("platzhalter")), key=lambda t: t["von"])
+    # immer nur ein Termin: der nächste echte, sonst der passende Platzhalter
+    termine = (echte or platz)[:1]
 
     spiele = []
     for sp in (load_yaml("data/spielplan.yaml").get("spiele") or []):

@@ -145,3 +145,5 @@ footer p{margin:0 0 6px}
 .plan tr.heim td:first-child{border-left:4px solid var(--clay)}
 .plan small{color:var(--mute)}
 @media(max-width:700px){.plan th:nth-child(5),.plan td:nth-child(5){display:none}}
+
+.greet{font-size:1.25em;font-weight:700;margin:6px 0;line-height:1.4}

@@ -1,18 +1,14 @@
-# Termine. Vergangene Termine verschwinden automatisch von der Website.
-# Automatisch: Ist unten "ical_url" gesetzt (Kalender-Export der Vereinslogistik o. Ä.),
-# werden die Termine daraus täglich übernommen und mit diesen hier zusammengeführt.
+# Veranstaltungen. Es wird immer nur EIN Termin angezeigt: der nächste echte Termin.
+# Gibt es keinen, erscheint der passende Platzhalter (platzhalter: true) im angegebenen Zeitraum.
+# Vergangene Termine verschwinden automatisch. Nur echte, bestätigte Termine eintragen!
 ical_url: ""
 
 termine:
-  - titel: Vorbereitungscamp Erwachsene
-    von: 2027-04-16
-    bis: 2027-04-18
-    ort: Tennispark Schwalbenstraße
-    text: Saisonvorbereitung für alle Mannschaftsspielerinnen und -spieler.
-    anmeldung: vereinslogistik
-  - titel: Vorbereitungscamp Jugend
-    von: 2027-04-23
-    bis: 2027-04-24
-    ort: Tennispark Schwalbenstraße
-    text: Saisonvorbereitung für unsere Jugendmannschaften.
-    anmeldung: vereinslogistik
+  - platzhalter: true
+    titel: Der TCO wünscht allen erholsame Feiertage und einen guten Aufschlag in 2027!
+    von: 2026-01-01
+    bis: 2026-12-31
+  - platzhalter: true
+    titel: Der TCO wünscht allen ein erfolgreiches Tennisjahr 2027!
+    von: 2027-01-01
+    bis: 2027-12-31
