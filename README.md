@@ -29,6 +29,6 @@ Am einfachsten: Text an Claude im Projekt „TCO – Vorstandsarbeit“ schicken
 ## Noch offen
 
 - Logo und Fotos sind Ausschnitte aus einem Screenshot (`static/img`). Originaldateien in guter Auflösung einsetzen.
-- Hosting und Domain: zunächst kostenlose Adresse (GitHub Pages oder Cloudflare Pages), später tc-ottobrunn.de umziehen.
+- Hosting und Domain: Domain tc-ottobrunn.net (GitHub Pages, DNS bei Domain Factory), Mail info@tc-ottobrunn.net, kasse@ leitet weiter.
 - E-Mail-Adressen der Ansprechpartner nur mit deren Zustimmung eintragen.
 - Impressum und Datenschutz vor dem Livegang vom Vorstand prüfen lassen.
