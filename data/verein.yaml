@@ -26,9 +26,9 @@ mitglieder:
 
 # Mannschaften: Zahl und Saison einmal pro Saison anpassen (Wächter erinnert über "stand").
 mannschaften:
-  anzahl: 21
+  anzahl: 19
   saison: Winterrunde 2026/27
-  text: 10 Jugend- und 11 Erwachsenenmannschaften
+  text: 10 Jugend- und 9 Erwachsenenmannschaften
 
 anlage:
   name: Unsere Plätze

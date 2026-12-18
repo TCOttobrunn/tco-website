@@ -3,7 +3,7 @@ titel: Zwischenfazit Winterrunde 2026/27
 datum: 2026-12-18
 sichtbar_bis: 2027-03-31
 ---
-Die Winterrunde 2026/27 ist fast zur Hälfte gespielt: 44 von 92 Begegnungen sind absolviert. So viele TCO-Teams wie nie zuvor sind in diesem Winter am Start, 10 Jugend- und 11 Erwachsenenmannschaften. Stand 18.12.2026:
+Die Winterrunde 2026/27 ist fast zur Hälfte gespielt: 44 von 92 Begegnungen sind absolviert. So viele TCO-Teams wie nie zuvor sind in diesem Winter am Start, 10 Jugend- und 9 Erwachsenenmannschaften. Stand 18.12.2026:
 
 **Tabellenführer**
 
