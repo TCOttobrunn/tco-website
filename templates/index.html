@@ -21,6 +21,9 @@
   <div>
    <h2>Spielbetrieb</h2>
    <p>Unsere Mannschaften spielen im Sommer und Winter in den Ligen des Bayerischen Tennis-Verbands, von der Kreisklasse bis zur Bayernliga. Aktuelle Spielpläne, Ergebnisse und Tabellen pflegt der BTV, deshalb findest du sie immer tagesaktuell auf unserer Vereinsseite dort.</p>
+   {% if spiele %}<h3>Nächste Spiele</h3>
+   <ul class="dates">{% for sp in spiele[:4] %}<li><span class="cal"><b>{{ '%02d' % sp.datum.day }}</b><span>{{ ['Jan','Feb','Mär','Apr','Mai','Jun','Jul','Aug','Sep','Okt','Nov','Dez'][sp.datum.month-1] }}</span></span><div><h3>{{ sp.mannschaft }}</h3><p>{{ sp.zeit }} Uhr · {{ sp.ha }} gegen {{ sp.gegner }}</p></div></li>{% endfor %}</ul>
+   <p><a href="spielplan.html">Ganzer Spielplan</a></p>{% endif %}
    <div class="btns" style="justify-content:flex-start"><a class="btn" href="{{ v.links.btv_mannschaften }}">Mannschaften und Tabellen</a><a class="btn ghost" href="{{ v.links.btv_verein }}">BTV-Vereinsseite</a></div>
   </div>
   <div class="card">

@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="pagehead"><div class="wrap"><h1>Spielplan Winterrunde 2026/27</h1><p>Alle kommenden Mannschaftsspiele des TC Ottobrunn. Vergangene Spiele verschwinden automatisch. Ergebnisse und Tabellen findest du beim <a href="{{ v.links.btv_mannschaften }}">BTV</a>.</p></div></section>
+<section class="band"><div class="wrap">
+{% if spiele %}
+<table class="plan">
+<thead><tr><th>Datum</th><th>Zeit</th><th>Mannschaft</th><th>Gegner</th><th>Ort</th></tr></thead>
+<tbody>
+{% for sp in spiele %}
+<tr class="{{ 'heim' if sp.ha == 'Heim' else 'ausw' }}"><td>{{ sp.datum | kurz }}</td><td>{{ sp.zeit }}</td><td>{{ sp.mannschaft }}</td><td>{{ sp.gegner }} <small>({{ sp.ha }})</small></td><td>{{ sp.ort }}</td></tr>
+{% endfor %}
+</tbody></table>
+<p class="note">Heimspiele finden in der Tennishalle Riemerling statt. Zuschauer sind willkommen!</p>
+{% else %}
+<p class="empty">Aktuell stehen keine Spiele an. Der Plan der nächsten Runde erscheint hier, sobald er feststeht.</p>
+{% endif %}
+</div></section>
+{% endblock %}

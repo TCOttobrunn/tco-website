@@ -139,3 +139,9 @@ footer p{margin:0 0 6px}
 .vl-fallback{text-align:center;color:var(--mute);font-size:17px;margin:12px 0 0}
 .gruppe{width:100%;max-width:900px;height:auto;margin:0 auto;border-radius:6px}
 .strip1{max-width:980px;margin:0 auto}.strip1 img{width:100%;height:auto}.gruppe{margin-bottom:8px}
+
+.plan{width:100%;border-collapse:collapse}
+.plan th,.plan td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.plan tr.heim td:first-child{border-left:4px solid var(--clay)}
+.plan small{color:var(--mute)}
+@media(max-width:700px){.plan th:nth-child(5),.plan td:nth-child(5){display:none}}

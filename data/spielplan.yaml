@@ -1,0 +1,646 @@
+# Winterrunde 2026/27 (Quelle: Vereinsspielplan). Vergangene Spiele werden automatisch ausgeblendet. Neue Runde: Liste ersetzen.
+spiele:
+- datum: '2026-10-03'
+  zeit: '16:00'
+  mannschaft: Damen Südliga 3 · Gr. 111
+  ha: Auswärts
+  gegner: SV Heimstetten
+  ort: Sporttraum Kirchheim
+  nr: 1600
+- datum: '2026-10-04'
+  zeit: '15:00'
+  mannschaft: Herren 40 Südliga 3 · Gr. 159
+  ha: Heim
+  gegner: TV Obing II
+  ort: Tennishalle Riemerling
+  nr: 2277
+- datum: '2026-10-04'
+  zeit: '16:00'
+  mannschaft: Damen 50 Südliga 1 · Gr. 206
+  ha: Heim
+  gegner: TC Harlaching München
+  ort: Raschke Taufkirchen
+  nr: 2940
+- datum: '2026-10-10'
+  zeit: '16:00'
+  mannschaft: Herren 40 Südliga 1 · Gr. 135
+  ha: Heim
+  gegner: TC Zorneding
+  ort: Tennishalle Riemerling
+  nr: 1934
+- datum: '2026-10-11'
+  zeit: '10:00'
+  mannschaft: Knaben 15 Südliga 3 · Gr. 279
+  ha: Auswärts
+  gegner: TC Riemerling
+  ort: Tennishalle Riemerling
+  nr: 3893
+- datum: '2026-10-11'
+  zeit: '10:00'
+  mannschaft: Mädchen 15 Südliga 3 · Gr. 318
+  ha: Auswärts
+  gegner: TSV Moosach München II
+  ort: ESV Spfrd.Neuaubing
+  nr: 4439
+- datum: '2026-10-11'
+  zeit: '10:00'
+  mannschaft: Bambini 12 Südliga 3 · Gr. 340
+  ha: Auswärts
+  gegner: TC Raschke Taufkirchen IV
+  ort: Raschke Taufkirchen
+  nr: 4745
+- datum: '2026-10-11'
+  zeit: '15:00'
+  mannschaft: Damen 40 Südliga 1 · Gr. 188
+  ha: Heim
+  gegner: TC Isen
+  ort: Tennishalle Riemerling
+  nr: 2680
+- datum: '2026-10-11'
+  zeit: '15:00'
+  mannschaft: Damen 40 Südliga 2 · Gr. 199
+  ha: Heim
+  gegner: STC München Süd II
+  ort: Tennishalle Riemerling
+  nr: 2836
+- datum: '2026-10-17'
+  zeit: '16:00'
+  mannschaft: Herren Südliga 3 · Gr. 048
+  ha: Heim
+  gegner: SV Helfendorf
+  ort: Tennishalle Riemerling
+  nr: 701
+- datum: '2026-10-17'
+  zeit: '16:00'
+  mannschaft: Mädchen 15 Südliga 3 · Gr. 317
+  ha: Heim
+  gegner: TC Riemerling
+  ort: Tennishalle Riemerling
+  nr: 4425
+- datum: '2026-10-18'
+  zeit: '10:00'
+  mannschaft: Bambini 12 Südliga 2 · Gr. 325
+  ha: Heim
+  gegner: TC Achental Grassau
+  ort: Tennishalle Riemerling
+  nr: 4529
+- datum: '2026-10-18'
+  zeit: '10:00'
+  mannschaft: Bambini 12 Südliga 3 · Gr. 339
+  ha: Auswärts
+  gegner: TC Sauerlach II
+  ort: Hammos Arena Höhenkirchen
+  nr: 4730
+- datum: '2026-10-24'
+  zeit: '11:00'
+  mannschaft: Junioren 18 Südliga 3 · Gr. 256
+  ha: Auswärts
+  gegner: 1.Deisenhofer Kinder-TC II
+  ort: Sportpark Beutelstahl
+  nr: 3566
+- datum: '2026-10-24'
+  zeit: '16:00'
+  mannschaft: Junioren 18 Südliga 2 · Gr. 237
+  ha: Auswärts
+  gegner: DJK Rosenheim
+  ort: Tennishalle Waldering
+  nr: 3274
+- datum: '2026-10-24'
+  zeit: '16:00'
+  mannschaft: Knaben 15 Südliga 4 · Gr. 290
+  ha: Auswärts
+  gegner: DJK Fasangarten München
+  ort: SV DJK Taufkirchen
+  nr: 4056
+- datum: '2026-10-24'
+  zeit: '17:00'
+  mannschaft: Herren 40 Südliga 3 · Gr. 159
+  ha: Auswärts
+  gegner: SVN München
+  ort: Raschke Taufkirchen
+  nr: 2278
+- datum: '2026-10-31'
+  zeit: '10:00'
+  mannschaft: Dunlop Midcourt U10 Südliga 1 · Gr. 354
+  ha: Auswärts
+  gegner: TC Raschke Taufkirchen II
+  ort: STC München Süd
+  nr: 4928
+- datum: '2026-11-01'
+  zeit: '15:00'
+  mannschaft: Herren 50 Südliga 1 · Gr. 162
+  ha: Heim
+  gegner: Polizei SV Haar
+  ort: Tennishalle Riemerling
+  nr: 2313
+- datum: '2026-11-07'
+  zeit: '16:00'
+  mannschaft: Bambini 12 Südliga 3 · Gr. 339
+  ha: Heim
+  gegner: DJK Darching
+  ort: Tennishalle Riemerling
+  nr: 4732
+- datum: '2026-11-08'
+  zeit: '10:00'
+  mannschaft: Knaben 15 Südliga 3 · Gr. 279
+  ha: Auswärts
+  gegner: TC Raschke Taufkirchen III
+  ort: Raschke Taufkirchen
+  nr: 3895
+- datum: '2026-11-08'
+  zeit: '15:00'
+  mannschaft: Herren 40 Südliga 3 · Gr. 159
+  ha: Auswärts
+  gegner: TeG Wasserburg-Reitmehring
+  ort: TC Kirchheim bei Mü.
+  nr: 2281
+- datum: '2026-11-14'
+  zeit: '10:00'
+  mannschaft: Bambini 12 Südliga 2 · Gr. 325
+  ha: Auswärts
+  gegner: TC Großhesselohe III
+  ort: TC Großhesselohe
+  nr: 4530
+- datum: '2026-11-14'
+  zeit: '16:00'
+  mannschaft: Mädchen 15 Südliga 3 · Gr. 318
+  ha: Heim
+  gegner: TC Ramersdorf
+  ort: Tennishalle Riemerling
+  nr: 4443
+- datum: '2026-11-15'
+  zeit: '10:00'
+  mannschaft: Junioren 18 Südliga 3 · Gr. 256
+  ha: Auswärts
+  gegner: TC Riemerling
+  ort: Tennishalle Riemerling
+  nr: 3569
+- datum: '2026-11-15'
+  zeit: '15:00'
+  mannschaft: Herren 50 Bayernliga · Gr. 029 SU
+  ha: Heim
+  gegner: TC Puchheim
+  ort: Tennishalle Riemerling
+  nr: 423
+- datum: '2026-11-15'
+  zeit: '16:00'
+  mannschaft: Damen 50 Südliga 1 · Gr. 206
+  ha: Auswärts
+  gegner: TC Forstenrieder Park
+  ort: Raschke Taufkirchen
+  nr: 2942
+- datum: '2026-11-15'
+  zeit: '16:00'
+  mannschaft: Bambini 12 Südliga 3 · Gr. 340
+  ha: Auswärts
+  gegner: TC Großhesselohe V
+  ort: TennisBase Oberhaching
+  nr: 4748
+- datum: '2026-11-21'
+  zeit: '10:00'
+  mannschaft: Dunlop Midcourt U10 Südliga 1 · Gr. 354
+  ha: Heim
+  gegner: TC Unterföhring
+  ort: STC München Süd
+  nr: 4930
+- datum: '2026-11-21'
+  zeit: '11:00'
+  mannschaft: Mädchen 15 Südliga 3 · Gr. 317
+  ha: Auswärts
+  gegner: 1.Deisenhofer Kinder-TC II
+  ort: Sportpark Beutelstahl
+  nr: 4428
+- datum: '2026-11-21'
+  zeit: '16:00'
+  mannschaft: Damen 40 Südliga 1 · Gr. 188
+  ha: Auswärts
+  gegner: TV Dürnbach
+  ort: TV Dürnbach
+  nr: 2682
+- datum: '2026-11-22'
+  zeit: '10:00'
+  mannschaft: Junioren 18 Südliga 2 · Gr. 237
+  ha: Auswärts
+  gegner: TSV Haar
+  ort: Hammos Arena Höhenkirchen
+  nr: 3278
+- datum: '2026-11-22'
+  zeit: '10:00'
+  mannschaft: Knaben 15 Südliga 4 · Gr. 290
+  ha: Heim
+  gegner: TC Großhesselohe III
+  ort: Tennishalle Riemerling
+  nr: 4060
+- datum: '2026-11-22'
+  zeit: '15:00'
+  mannschaft: Damen 40 Südliga 2 · Gr. 199
+  ha: Heim
+  gegner: TC Grünwald
+  ort: Tennishalle Riemerling
+  nr: 2839
+- datum: '2026-11-28'
+  zeit: '17:00'
+  mannschaft: Herren 40 Südliga 1 · Gr. 135
+  ha: Auswärts
+  gegner: TSV Haar II
+  ort: TSV Haar
+  nr: 1938
+- datum: '2026-12-05'
+  zeit: '16:00'
+  mannschaft: Mädchen 15 Südliga 3 · Gr. 318
+  ha: Heim
+  gegner: TC Raschke Taufkirchen IV
+  ort: Tennishalle Riemerling
+  nr: 4445
+- datum: '2026-12-06'
+  zeit: '10:00'
+  mannschaft: Bambini 12 Südliga 2 · Gr. 325
+  ha: Heim
+  gegner: TC Raschke Taufkirchen III
+  ort: Tennishalle Riemerling
+  nr: 4533
+- datum: '2026-12-06'
+  zeit: '12:00'
+  mannschaft: Dunlop Midcourt U10 Südliga 1 · Gr. 354
+  ha: Auswärts
+  gegner: TC Aschheim II
+  ort: TC Kirchheim bei Mü.
+  nr: 4931
+- datum: '2026-12-06'
+  zeit: '15:00'
+  mannschaft: Damen Südliga 3 · Gr. 111
+  ha: Heim
+  gegner: TC Unterföhring III
+  ort: Tennishalle Riemerling
+  nr: 1604
+- datum: '2026-12-06'
+  zeit: '16:00'
+  mannschaft: Damen 50 Südliga 1 · Gr. 206
+  ha: Heim
+  gegner: TC Ramersdorf
+  ort: Raschke Taufkirchen
+  nr: 2943
+- datum: '2026-12-12'
+  zeit: '16:00'
+  mannschaft: Herren 50 Bayernliga · Gr. 029 SU
+  ha: Auswärts
+  gegner: TC Pliening
+  ort: Sporttraum Kirchheim
+  nr: 425
+- datum: '2026-12-12'
+  zeit: '16:00'
+  mannschaft: Mädchen 15 Südliga 3 · Gr. 317
+  ha: Heim
+  gegner: TSV Haar
+  ort: Tennishalle Riemerling
+  nr: 4430
+- datum: '2026-12-13'
+  zeit: '15:00'
+  mannschaft: Herren 50 Südliga 1 · Gr. 162
+  ha: Heim
+  gegner: TC Topspin
+  ort: Tennishalle Riemerling
+  nr: 2317
+- datum: '2026-12-13'
+  zeit: '15:00'
+  mannschaft: Herren 40 Südliga 1 · Gr. 135
+  ha: Auswärts
+  gegner: TF Markt Schwaben
+  ort: Tennispark Anzing
+  nr: 1939
+- datum: '2026-12-19'
+  zeit: '16:00'
+  mannschaft: Junioren 18 Südliga 2 · Gr. 237
+  ha: Auswärts
+  gegner: TC Raschke Taufkirchen III
+  ort: Sportpark Beutelstahl
+  nr: 3281
+- datum: '2026-12-19'
+  zeit: '16:00'
+  mannschaft: Bambini 12 Südliga 3 · Gr. 339
+  ha: Heim
+  gegner: TSV 1860 Rosenheim
+  ort: Tennishalle Riemerling
+  nr: 4735
+- datum: '2026-12-20'
+  zeit: '10:00'
+  mannschaft: Knaben 15 Südliga 3 · Gr. 279
+  ha: Heim
+  gegner: TC Ramersdorf
+  ort: Tennishalle Riemerling
+  nr: 3898
+- datum: '2026-12-20'
+  zeit: '15:00'
+  mannschaft: Herren Südliga 3 · Gr. 048
+  ha: Auswärts
+  gegner: TC Neuhaus II
+  ort: TC Neuhaus
+  nr: 708
+- datum: '2027-01-09'
+  zeit: '15:00'
+  mannschaft: Bambini 12 Südliga 2 · Gr. 325
+  ha: Auswärts
+  gegner: TSV Siegsdorf
+  ort: TC Neuhaus
+  nr: 4536
+- datum: '2027-01-09'
+  zeit: '16:00'
+  mannschaft: Herren 50 Südliga 1 · Gr. 162
+  ha: Heim
+  gegner: SV Helfendorf
+  ort: Tennishalle Riemerling
+  nr: 2319
+- datum: '2027-01-09'
+  zeit: '16:00'
+  mannschaft: Junioren 18 Südliga 2 · Gr. 237
+  ha: Heim
+  gegner: TC Brunnthal
+  ort: Tennishalle Riemerling
+  nr: 3283
+- datum: '2027-01-10'
+  zeit: '12:00'
+  mannschaft: Herren 40 Südliga 3 · Gr. 159
+  ha: Heim
+  gegner: ATSV Kirchseeon
+  ort: Tennispark Zillerhof Gröbenzell
+  nr: 2285
+- datum: '2027-01-10'
+  zeit: '15:00'
+  mannschaft: Damen 40 Südliga 2 · Gr. 199
+  ha: Heim
+  gegner: MTV 1879 München II
+  ort: Tennishalle Riemerling
+  nr: 2841
+- datum: '2027-01-16'
+  zeit: '16:00'
+  mannschaft: Junioren 18 Südliga 3 · Gr. 256
+  ha: Heim
+  gegner: TP Isartal Baierbrunn
+  ort: Tennishalle Riemerling
+  nr: 3571
+- datum: '2027-01-17'
+  zeit: '10:00'
+  mannschaft: Bambini 12 Südliga 3 · Gr. 340
+  ha: Heim
+  gegner: SV DJK Taufkirchen
+  ort: Tennishalle Riemerling
+  nr: 4752
+- datum: '2027-01-23'
+  zeit: '16:00'
+  mannschaft: Bambini 12 Südliga 3 · Gr. 339
+  ha: Heim
+  gegner: TC Höhenkirchen
+  ort: Tennishalle Riemerling
+  nr: 4740
+- datum: '2027-01-23'
+  zeit: '17:00'
+  mannschaft: Herren 40 Südliga 1 · Gr. 135
+  ha: Auswärts
+  gegner: Polizei SV Haar
+  ort: TSV Haar
+  nr: 1942
+- datum: '2027-01-24'
+  zeit: '10:00'
+  mannschaft: Bambini 12 Südliga 3 · Gr. 340
+  ha: Heim
+  gegner: TeG Kirchheim
+  ort: Tennishalle Riemerling
+  nr: 4754
+- datum: '2027-01-24'
+  zeit: '11:00'
+  mannschaft: Herren 50 Bayernliga · Gr. 029 SU
+  ha: Auswärts
+  gegner: GW Luitpoldpark München
+  ort: Münchner Sportclub
+  nr: 429
+- datum: '2027-01-24'
+  zeit: '15:00'
+  mannschaft: Damen Südliga 3 · Gr. 111
+  ha: Auswärts
+  gegner: TC Aschheim II
+  ort: TC Kirchheim bei Mü.
+  nr: 1605
+- datum: '2027-01-31'
+  zeit: '10:00'
+  mannschaft: Damen 50 Südliga 1 · Gr. 206
+  ha: Heim
+  gegner: TC Riemerling
+  ort: TennisBase Oberhaching
+  nr: 2949
+- datum: '2027-01-31'
+  zeit: '10:00'
+  mannschaft: Mädchen 15 Südliga 3 · Gr. 318
+  ha: Auswärts
+  gegner: TS Jahn München
+  ort: TS Jahn München
+  nr: 4449
+- datum: '2027-02-06'
+  zeit: '16:00'
+  mannschaft: Herren 40 Südliga 3 · Gr. 159
+  ha: Auswärts
+  gegner: Scheck Club
+  ort: SportScheck Unterföhring
+  nr: 2287
+- datum: '2027-02-06'
+  zeit: '16:00'
+  mannschaft: Junioren 18 Südliga 2 · Gr. 237
+  ha: Heim
+  gegner: STC München Süd
+  ort: Tennishalle Riemerling
+  nr: 3285
+- datum: '2027-02-07'
+  zeit: '10:00'
+  mannschaft: Mädchen 15 Südliga 3 · Gr. 317
+  ha: Heim
+  gegner: SC Baldham-Vaterstetten
+  ort: Tennishalle Riemerling
+  nr: 4434
+- datum: '2027-02-07'
+  zeit: '11:00'
+  mannschaft: Knaben 15 Südliga 4 · Gr. 290
+  ha: Auswärts
+  gegner: TSV Forstenried München
+  ort: TV Stockdorf
+  nr: 4066
+- datum: '2027-02-13'
+  zeit: '16:00'
+  mannschaft: Herren Südliga 3 · Gr. 048
+  ha: Heim
+  gegner: ETC Siegertsbrunn
+  ort: Tennishalle Riemerling
+  nr: 711
+- datum: '2027-02-13'
+  zeit: '16:00'
+  mannschaft: Junioren 18 Südliga 3 · Gr. 256
+  ha: Heim
+  gegner: DJK Fasangarten München
+  ort: Tennishalle Riemerling
+  nr: 3574
+- datum: '2027-02-14'
+  zeit: '15:00'
+  mannschaft: Damen Südliga 3 · Gr. 111
+  ha: Heim
+  gegner: 1.Deisenhofer Kinder-TC
+  ort: Tennishalle Riemerling
+  nr: 1607
+- datum: '2027-02-20'
+  zeit: '10:00'
+  mannschaft: Bambini 12 Südliga 2 · Gr. 325
+  ha: Auswärts
+  gegner: STC Oberland
+  ort: Sportcenter Hahn Wolfratshausen
+  nr: 4540
+- datum: '2027-02-20'
+  zeit: '12:00'
+  mannschaft: Knaben 15 Südliga 3 · Gr. 279
+  ha: Auswärts
+  gegner: TeG Kirchheim
+  ort: TC Kirchheim bei Mü.
+  nr: 3900
+- datum: '2027-02-20'
+  zeit: '16:00'
+  mannschaft: Damen 40 Südliga 2 · Gr. 199
+  ha: Auswärts
+  gegner: Scheck Club
+  ort: SportScheck Unterföhring
+  nr: 2848
+- datum: '2027-02-20'
+  zeit: '17:00'
+  mannschaft: Herren 50 Südliga 1 · Gr. 162
+  ha: Auswärts
+  gegner: TP Isartal Baierbrunn
+  ort: Raschke Taufkirchen
+  nr: 2321
+- datum: '2027-02-21'
+  zeit: '10:00'
+  mannschaft: Knaben 15 Südliga 4 · Gr. 290
+  ha: Auswärts
+  gegner: ETC Siegertsbrunn
+  ort: Hammos Arena Höhenkirchen
+  nr: 4067
+- datum: '2027-02-21'
+  zeit: '15:00'
+  mannschaft: Herren 50 Bayernliga · Gr. 029 SU
+  ha: Heim
+  gegner: TC Blutenburg München
+  ort: Tennishalle Riemerling
+  nr: 432
+- datum: '2027-02-21'
+  zeit: '15:00'
+  mannschaft: Damen 40 Südliga 1 · Gr. 188
+  ha: Heim
+  gegner: TC Riemerling
+  ort: Tennishalle Riemerling
+  nr: 2687
+- datum: '2027-02-27'
+  zeit: '16:00'
+  mannschaft: Herren 40 Südliga 1 · Gr. 135
+  ha: Heim
+  gegner: SV Walpertskirchen
+  ort: Tennishalle Riemerling
+  nr: 1945
+- datum: '2027-02-27'
+  zeit: '16:00'
+  mannschaft: Junioren 18 Südliga 3 · Gr. 256
+  ha: Heim
+  gegner: TC Ramersdorf
+  ort: Tennishalle Riemerling
+  nr: 3577
+- datum: '2027-02-27'
+  zeit: '17:00'
+  mannschaft: Damen 50 Südliga 1 · Gr. 206
+  ha: Auswärts
+  gegner: TC Raschke Taufkirchen III
+  ort: Raschke Taufkirchen
+  nr: 2951
+- datum: '2027-03-06'
+  zeit: '16:00'
+  mannschaft: Herren Südliga 3 · Gr. 048
+  ha: Auswärts
+  gegner: TC Egling
+  ort: TSV Schäftlarn
+  nr: 713
+- datum: '2027-03-07'
+  zeit: '10:00'
+  mannschaft: Knaben 15 Südliga 4 · Gr. 290
+  ha: Heim
+  gegner: TSV Neubiberg-Ottobrunn II
+  ort: Tennishalle Riemerling
+  nr: 4069
+- datum: '2027-03-07'
+  zeit: '10:00'
+  mannschaft: Mädchen 15 Südliga 3 · Gr. 318
+  ha: Auswärts
+  gegner: TSV Milbertshofen
+  ort: STK Garching
+  nr: 4453
+- datum: '2027-03-13'
+  zeit: '15:00'
+  mannschaft: Herren 50 Südliga 1 · Gr. 162
+  ha: Auswärts
+  gegner: TC Rot-Weiß Bad Tölz
+  ort: TC Murnau
+  nr: 2325
+- datum: '2027-03-13'
+  zeit: '15:00'
+  mannschaft: Herren Südliga 3 · Gr. 048
+  ha: Auswärts
+  gegner: TC Weyarn
+  ort: Hammos Arena
+  nr: 715
+- datum: '2027-03-13'
+  zeit: '16:00'
+  mannschaft: Bambini 12 Südliga 3 · Gr. 339
+  ha: Auswärts
+  gegner: TC Topspin
+  ort: Tennishalle Riemerling
+  nr: 4743
+- datum: '2027-03-13'
+  zeit: '16:00'
+  mannschaft: Bambini 12 Südliga 3 · Gr. 340
+  ha: Auswärts
+  gegner: HC Wacker München II
+  ort: HC Wacker München
+  nr: 4758
+- datum: '2027-03-14'
+  zeit: '10:00'
+  mannschaft: Damen 40 Südliga 2 · Gr. 199
+  ha: Auswärts
+  gegner: TC Großhesselohe
+  ort: Sportcenter Hahn Wolfratshausen
+  nr: 2849
+- datum: '2027-03-14'
+  zeit: '12:00'
+  mannschaft: Mädchen 15 Südliga 3 · Gr. 317
+  ha: Auswärts
+  gegner: TC Zorneding
+  ort: Tennispark Anzing
+  nr: 4438
+- datum: '2027-03-14'
+  zeit: '15:00'
+  mannschaft: Herren 50 Bayernliga · Gr. 029 SU
+  ha: Heim
+  gegner: TC Grün-Weiß Gräfelfing
+  ort: Tennishalle Riemerling
+  nr: 435
+- datum: '2027-03-20'
+  zeit: '10:00'
+  mannschaft: Dunlop Midcourt U10 Südliga 1 · Gr. 354
+  ha: Heim
+  gegner: TC Großhesselohe II
+  ort: STC München Süd
+  nr: 4934
+- datum: '2027-03-20'
+  zeit: '16:00'
+  mannschaft: Damen 40 Südliga 1 · Gr. 188
+  ha: Auswärts
+  gegner: TC Sportpark Deisenhofen
+  ort: Sportpark Beutelstahl
+  nr: 2689
+- datum: '2027-03-21'
+  zeit: '10:00'
+  mannschaft: Knaben 15 Südliga 3 · Gr. 279
+  ha: Heim
+  gegner: WB Fideliopark München II
+  ort: Tennishalle Riemerling
+  nr: 3904

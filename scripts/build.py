@@ -107,6 +107,13 @@ def main():
             termine.append(t)
     termine.sort(key=lambda t: t["von"])
 
+    spiele = []
+    for sp in (load_yaml("data/spielplan.yaml").get("spiele") or []):
+        sp["datum"] = d(sp["datum"])
+        if sp["datum"] >= TODAY:
+            spiele.append(sp)
+    spiele.sort(key=lambda x: (x["datum"], x["zeit"]))
+
     news = load_news()
     aktuell = [n for n in news if n["aktuell"]]
 
@@ -114,7 +121,7 @@ def main():
     env.filters["kurz"] = datum_kurz
     env.filters["lang"] = datum_lang
     env.filters["jahr"] = datum_jahr
-    ctx = dict(v=verein, termine=termine,
+    ctx = dict(v=verein, termine=termine, spiele=spiele,
                news=aktuell, archiv=[n for n in news if not n["aktuell"]], heute=TODAY,
                jahr=TODAY.year)
 
@@ -125,6 +132,7 @@ def main():
         "index.html": ("index.html", "Start"),
         "verein.html": ("verein.html", "Verein"),
         "mannschaften.html": ("mannschaften.html", "Mannschaften"),
+        "spielplan.html": ("spielplan.html", "Spielplan"),
         "termine.html": ("termine.html", "Veranstaltungen"),
         "mitglied-werden.html": ("mitglied.html", "Mitglied werden"),
         "news.html": ("news.html", "News"),
