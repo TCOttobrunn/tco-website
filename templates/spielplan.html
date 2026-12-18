@@ -10,7 +10,7 @@
 <tr class="{{ 'heim' if sp.ha == 'Heim' else 'ausw' }}"><td>{{ sp.datum | kurz }}</td><td>{{ sp.zeit }}</td><td>{{ sp.mannschaft }}</td><td>{{ sp.gegner }} <small>({{ sp.ha }})</small></td><td>{{ sp.ort }}</td></tr>
 {% endfor %}
 </tbody></table>
-<p class="note">Heimspiele finden in der Tennishalle Riemerling statt. Zuschauer sind willkommen!</p>
+<p class="note">Die meisten Heimspiele finden in der Tennishalle Riemerling statt, der Spielort steht jeweils in der Tabelle. Zuschauer sind willkommen!</p>
 {% else %}
 <p class="empty">Aktuell stehen keine Spiele an. Der Plan der nächsten Runde erscheint hier, sobald er feststeht.</p>
 {% endif %}
