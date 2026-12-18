@@ -21,7 +21,7 @@ Die Winterrunde 2026/27 ist fast zur Hälfte gespielt: 44 von 92 Begegnungen sin
 
 **Mitten im Rennen:** Herren (Südliga 3) auf Platz 3 mit erst einer Begegnung, Damen 40 II (Südliga 2) auf Platz 3, Junioren 18 (Südliga 2) auf Platz 4.
 
-Die übrigen Teams kämpfen noch um Punkte. Nach der Weihnachtspause ist noch viel möglich, besonders für die Mannschaften, die sich neu finden: die jüngsten Teams sammeln in ihrer ersten Saison wertvolle Erfahrung.
+Die übrigen Teams kämpfen noch um Punkte, nach der Weihnachtspause ist in allen Gruppen noch viel möglich.
 
 Am Wochenende 19. und 20. Dezember stehen vier Begegnungen an, weiter geht es am 9. Januar. Den kompletten Plan findet ihr im [Spielplan](spielplan.html), alle Ergebnisse und Tabellen tagesaktuell beim BTV unter **Mannschaften**.
 
